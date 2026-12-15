@@ -6,6 +6,12 @@
 <meta name="color-scheme" content="light">
 <link rel="icon" href="data:,">
 <title>広告ゲームフル！！</title>
+<meta name="description" content="広告でよく見るあのミニゲームだけ、やり込み満載で。ゲートで兵士を増やして押し寄せる赤軍を撃ち抜く、無料・登録なしのブラウザゲーム。">
+<meta property="og:title" content="広告ゲームフル！！">
+<meta property="og:description" content="ゲートで兵士を増やして、押し寄せる赤軍を撃ち抜く。武器Lv50・ボス・エンドレスあり。無料・登録なし。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://abcdtaiki0515-bit.github.io/koukoku-game-full/">
+<meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800;900&display=swap" rel="stylesheet">
@@ -1687,6 +1693,7 @@ function finishRun(win,reason){
       "Wave "+run.wave+" 到達！"+(isNewEndlessRecord?"最高記録更新！":"（最高 Wave "+save.records.bestEndless+"）"),
       "最大兵士 "+fmtBig(run.maxCount)+"人／撃破 "+fmtBig(Math.floor(run.kills))+"人",
       "武器："+weaponDef().name+" Lv."+weaponLevel()+"／タイム "+run.elapsed.toFixed(1)+"秒",
+      "https://abcdtaiki0515-bit.github.io/koukoku-game-full/",
       "#広告ゲームフル"
     ].join("\n");
     xBtn.href="https://x.com/intent/post?text="+encodeURIComponent(postText);
